@@ -24,7 +24,6 @@ I also like taking systems apart, which is how I ended up in CTFs. It's all the 
 ## Toolbox
 
 [![Java](https://img.shields.io/badge/Java-B07219?logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Fortran](https://img.shields.io/badge/Fortran-734F96?logo=fortran&logoColor=white)](https://fortran-lang.org/)
 [![SQL](https://img.shields.io/badge/SQL-336791)](https://en.wikipedia.org/wiki/SQL)
 [![JavaScript](https://img.shields.io/badge/JavaScript-E4CA46?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
