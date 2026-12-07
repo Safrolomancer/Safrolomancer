@@ -34,8 +34,7 @@ I also like taking systems apart, which is how I ended up in CTFs. It's all the 
 [![Git](https://img.shields.io/badge/Git-D34F36?logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/)
 [![JUnit 5](https://img.shields.io/badge/JUnit_5-26855E?logo=junit5&logoColor=white)](https://junit.org/junit5/)
-[![Figma](https://img.shields.io/badge/Figma-A259A0?logo=figma&logoColor=white)](https://www.figma.com/)
-[![macOS](https://img.shields.io/badge/macOS-30343B?logo=apple&logoColor=white)](https://www.apple.com/macos/)
+
 
 ## Contact
 
